@@ -11,7 +11,7 @@ V tem delu bomo predstavili najpogostejše načine uporabe naše rešitve. Navod
    - Postavite se v projektni direktorij.
    - Zaženite predvajalnik s pomočjo naslednjega ukaza:
      ```bash
-     predvajalnik.py [zastavice]
+     python predvajalnik.py [zastavice]
      ```
    - Možne zastavice:
      - `-h`: Izpiše pomoč in primer uporabe.
@@ -33,7 +33,7 @@ V tem delu bomo predstavili najpogostejše načine uporabe naše rešitve. Navod
    - Postavite se v projektni direktorij.
    - Zaženite skripto za procesiranje datotek s pomočjo naslednjega ukaza:
      ```bash
-     ProcessFiles.py -d [ime_direktorija]
+     python ProcessFiles.py -d [ime_direktorija]
      ```
    - Možne zastavice:
      - `-d`: Določi pot do direktorija, v katerem bodo procesirani posnetki in izvedena detekcija.
