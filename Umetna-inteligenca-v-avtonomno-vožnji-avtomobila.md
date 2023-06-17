@@ -1,6 +1,6 @@
 # 1. Povzetek projektnih specifikacij
 
-Cilj tega študentskega projekta je razviti sistem za prepoznavo nevarnosti na cestišču iz kabine avtomobila s pomočjo kamere. Posebej se bomo osredotočili na prepoznavo pešcev. Projekt bo omogočil avtonomno vožnjo avtomobila z uporabo umetne inteligence.
+Cilj tega študentskega projekta je učenje projektnega vodenja in razvoj sistem za prepoznavo nevarnosti na cestišču iz kabine avtomobila s pomočjo kamere. Posebej se bomo osredotočili na prepoznavo pešcev. Projekt bo omogočil avtonomno vožnjo avtomobila z uporabo umetne inteligence.
 
 # 2. Opis rešitve
 
