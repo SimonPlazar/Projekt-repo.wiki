@@ -38,11 +38,7 @@ Glavne komponente našega sistema vključujejo:
    - Računalniški sistem mora imeti zadostno procesorsko moč in pomnilnik za obdelavo slik v realnem času.
 
 2. Programska oprema:
-   - Sistem za obdelavo slik in prepoznavanje pešce
-
-v mora biti implementiran s pomočjo algoritmov globokega učenja.
-   - Potrebne bodo knjižnice in orodja za razvoj in upravljanje učnih modelov.
-   - Sistem mora biti integriran z obstoječimi komponentami avtonomnega vožnje avtomobila.
+   - Sistem zasnovan v tem repozitoriju.
 
 ## Zaključek
 
