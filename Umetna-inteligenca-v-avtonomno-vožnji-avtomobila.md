@@ -35,7 +35,3 @@ Glavne komponente našega sistema vključujejo:
 
 2. Programska oprema:
    - Sistem zasnovan v tem repozitoriju.
-
-# Zaključek
-
-Projektna specifikacija za sistem umetne inteligence v avtonomni vožnji avtomobila, ki se osredotoča na prepoznavo nevarnosti na cestišču in prepoznavo pešcev, je opisala namen projekta, način reševanja potreb uporabnikov ter funkcionalne in sistemskih zahtev. S temi specifikacijami bomo imeli jasno usmeritev pri razvoju sistema in vzpostavitvi projektnega okolja.
