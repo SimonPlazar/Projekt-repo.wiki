@@ -1,8 +1,8 @@
-## 1. Povzetek projektnih specifikacij
+# 1. Povzetek projektnih specifikacij
 
 Cilj tega študentskega projekta je razviti sistem za prepoznavo nevarnosti na cestišču iz kabine avtomobila s pomočjo kamere. Posebej se bomo osredotočili na prepoznavo pešcev. Projekt bo omogočil avtonomno vožnjo avtomobila z uporabo umetne inteligence.
 
-## 2. Opis rešitve
+# 2. Opis rešitve
 
 Umetna inteligenca v avtonomni vožnji avtomobila temelji na uporabi naprednih algoritmov strojnega učenja in računalniškega vida. Naš sistem bo uporabljal kamero, nameščeno v kabini avtomobila, za zajemanje slike cestišča pred vozilom. S pomočjo učenih modelov globokega učenja bo sistem prepoznal pešce na cestišču.
 
@@ -12,9 +12,9 @@ Glavne komponente našega sistema vključujejo:
 2. Prepoznavanje pešcev na cestišču.
 3. Sprejemanje odločitev za avtonomno vožnjo na podlagi prepoznanih nevarnosti.
 
-## 3. Funkcionalne zahteve
+# 3. Funkcionalne zahteve
 
-### 3.1 Glavne funkcionalnosti
+## 3.1 Glavne funkcionalnosti
 
 1. Zajem in obdelava slike:
    - Sistem mora biti sposoben zajeti sliko iz kamere v realnem času.
@@ -27,7 +27,7 @@ Glavne komponente našega sistema vključujejo:
 3. Sprejemanje odločitev za avtonomno vožnjo:
    - Na podlagi prepoznanih nevarnosti mora sistem sprejemati odločitve za avtonomno vožnjo.
 
-### 3.2 Sistemski zahtevi
+## 3.2 Sistemski zahtevi
 
 1. Hardverski zahtevi:
    - Kamero je treba namestiti v kabino avtomobila in jo povezati s sistemom.
@@ -36,6 +36,6 @@ Glavne komponente našega sistema vključujejo:
 2. Programska oprema:
    - Sistem zasnovan v tem repozitoriju.
 
-## Zaključek
+# Zaključek
 
 Projektna specifikacija za sistem umetne inteligence v avtonomni vožnji avtomobila, ki se osredotoča na prepoznavo nevarnosti na cestišču in prepoznavo pešcev, je opisala namen projekta, način reševanja potreb uporabnikov ter funkcionalne in sistemskih zahtev. S temi specifikacijami bomo imeli jasno usmeritev pri razvoju sistema in vzpostavitvi projektnega okolja.
