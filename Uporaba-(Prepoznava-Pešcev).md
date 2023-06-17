@@ -41,8 +41,28 @@ V tem delu bomo predstavili najpogostejše načine uporabe naše rešitve. Navod
 3. Rezultat:
    - Program bo prebral vsak posnetek v določenem direktoriju in označil pešce, ki se pojavijo.
    - Prepoznani pešci bodo označeni na posnetku s pravokotniki, ki bodo obarvani glede na razdaljo od kamere.
-   - Proces
-
-izbrani posnetki se shranijo v direktorij "Output", kjer jih lahko uporabnik pregleda.
+   - Procesirani posnetki se shranijo v direktorij "Output", kjer jih lahko uporabnik pregleda.
 
 Opomba: Ta primer aplikacije ne predvaja posnetka v realnem času, temveč izvaja detekcijo na vseh datotekah v podanem direktoriju.
+
+## Primer uporabe 3: Detektiranje slike v direktoriju
+
+Kaj uporabnik želi narediti:
+Uporabnik želi izvesti detekcijo pešcev na sliki v določenem direktoriju.
+
+Koraki izvedbe:
+1. Odprite terminal ali ukazni poziv in aktivirajte okolje.
+2. Postavite se v projektni direktorij.
+3. Zaženite skripto za procesiranje datotek s pomočjo naslednjega ukaza:
+   ```
+   python ProcessFiles.py -i [pot_do_slike]
+   ```
+   Možne zastavice:
+   - `-i` ali `-input`: Določi pot do slike v direktoriju `data`.
+
+Rezultat:
+- Program bo prebral sliko na podani poti in izvedel detekcijo pešcev na njej.
+- Prepoznani pešci bodo označeni na sliki s pravokotniki, ki bodo obarvani glede na razdaljo od kamere.
+- Obdelana slika bo shranjena v direktorij "Output", kjer jo lahko uporabnik pregleda.
+
+Opomba: Ta primer aplikacije ne predvaja prikaže slike, temveč izvaja detekcijo na posameznih slikah v podanem direktoriju.
