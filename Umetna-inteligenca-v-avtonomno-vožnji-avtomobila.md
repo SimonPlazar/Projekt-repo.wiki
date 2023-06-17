@@ -9,9 +9,8 @@ Umetna inteligenca v avtonomni vožnji avtomobila temelji na uporabi naprednih a
 Glavne komponente našega sistema vključujejo:
 
 1. Zajem slike iz kamere v kabini avtomobila.
-2. Obdelava slike in izolacija cestišča.
-3. Prepoznavanje pešcev na cestišču.
-4. Sprejemanje odločitev za avtonomno vožnjo na podlagi prepoznanih nevarnosti.
+2. Prepoznavanje pešcev na cestišču.
+3. Sprejemanje odločitev za avtonomno vožnjo na podlagi prepoznanih nevarnosti.
 
 ## 3. Funkcionalne zahteve
 
@@ -19,17 +18,14 @@ Glavne komponente našega sistema vključujejo:
 
 1. Zajem in obdelava slike:
    - Sistem mora biti sposoben zajeti sliko iz kamere v realnem času.
-   - Iz slike je treba izolirati cestišče in odstraniti motnje.
    - Slika mora biti ustrezno obdelana za nadaljnjo analizo.
 
 2. Prepoznavanje pešcev:
    - Sistem mora prepoznati pešce na cestišču.
    - Prepoznavanje naj poteka z visoko natančnostjo in hitrostjo.
-   - Sistem mora zaznati položaj pešcev glede na vozilo.
 
 3. Sprejemanje odločitev za avtonomno vožnjo:
    - Na podlagi prepoznanih nevarnosti mora sistem sprejemati odločitve za avtonomno vožnjo.
-   - Sistem mora ustrezno ukrepati, da se izogne trčenju s pešci.
 
 ### 3.2 Sistemski zahtevi
 
