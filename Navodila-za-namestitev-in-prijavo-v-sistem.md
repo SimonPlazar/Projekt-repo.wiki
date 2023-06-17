@@ -12,7 +12,7 @@ Sledite spodnjim korakom, da namestite in testirate sistem za uporabo naše reš
 git clone <URL-repozitorija>
 ```
 
-## 2. Namestitev Pythona WIP
+## 2. Namestitev Pythona
 
 1. Preverite, ali je Python že nameščen v vašem sistemu tako, da v ukazni vrstici ali terminalu izvedete naslednji ukaz:
 
@@ -71,7 +71,7 @@ conda activate ime-virtualnega-okolja
 pip install -r requirements.txt
 ```
 
-## 7. Testiranje namestitve
+## 7. Testiranje namestitve WIP
 
 1. Prepričajte se, da ste še vedno v aktiviranem virtualnem okolju.
 2. Zaženite preizkusno skripto ali testno datoteko, da preverite, ali so vsa potrebna orodja pravilno nameščena:
