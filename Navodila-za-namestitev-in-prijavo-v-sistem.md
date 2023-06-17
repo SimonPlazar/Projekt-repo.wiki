@@ -12,7 +12,7 @@ Sledite spodnjim korakom, da namestite in testirate sistem za uporabo naše reš
 git clone <URL-repozitorija>
 ```
 
-## 2. Namestitev Pythona
+## 2. Namestitev Pythona WIP
 
 1. Preverite, ali je Python že nameščen v vašem sistemu tako, da v ukazni vrstici ali terminalu izvedete naslednji ukaz:
 
