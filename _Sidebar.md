@@ -62,7 +62,7 @@
 ## 2. Opazovanje voznikove pozornosti (Enej Šercer)
 <details><summary>
 
-### [Namestitev](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-())
+### [Namestitev](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev2)
 
 </summary>
 </details>
