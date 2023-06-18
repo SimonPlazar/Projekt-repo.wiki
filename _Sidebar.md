@@ -1,5 +1,5 @@
 # Umetna inteligenca v avtonomni vožnji avtomobila
-* ### [Uvod](https://github.com/SimonPlazar/Projekt-repo/wiki/Projekt)
+* ### [Uvod](https://github.com/SimonPlazar/Projekt-repo/wiki)
 
 ## 1. Prepoznava nevarnosti na cesti (Simon Plazar)
 <details>
