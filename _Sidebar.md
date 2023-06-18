@@ -67,5 +67,12 @@
 </summary>
 </details>
 
+<details><summary>
+
+### [Uporaba](https://github.com/SimonPlazar/Projekt-repo/wiki/Uporaba-(Opazovanje-voznikove-pozornosti))
+
+</summary>
+</details>
+
 
 
