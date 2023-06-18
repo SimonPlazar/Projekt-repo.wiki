@@ -1,11 +1,10 @@
 # Umetna inteligenca v avtonomni vožnji avtomobila
 * ### [Uvod](https://github.com/SimonPlazar/Projekt-repo/wiki/Projekt)
 
-<h2>1. Prepoznava nevarnosti na cesti (Simon Plazar)</h2>
-<details open>
-<summary>
-<h3><a href="https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev">Prepoznava pešcev</a></h3
-></summary>
+## 1. Prepoznava nevarnosti na cesti (Simon Plazar)
+<details open><summary>
+<h3><a href="https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev">Prepoznava pešcev</a></h3>
+</summary>
 
 #### [1. Povzetek projektnih specifikacij](https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev#1-povzetek-projektnih-specifikacij)
 #### [2. Opis rešitve](https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev#2-opis-re%C5%A1itve)
