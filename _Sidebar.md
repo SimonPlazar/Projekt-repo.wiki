@@ -1,4 +1,4 @@
-Umetna inteligenca v avtonomni vožnji avtomobila
+# Umetna inteligenca v avtonomni vožnji avtomobila
 * [Uvod](https://github.com/SimonPlazar/Projekt-repo/wiki/Projekt)
 
 1. Prepoznava pešca (Simon Plazar)
