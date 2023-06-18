@@ -60,9 +60,11 @@
 </details>
 
 ## 2. Opazovanje voznikove pozornosti (Enej Šercer)
-<details>
-test
-</details>
+<details><summary>
+
+### [Namestitev](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Opazovanje voznikove pozornosti))
+
+</summary>
 
 
 
