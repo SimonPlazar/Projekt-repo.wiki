@@ -4,10 +4,7 @@
 ## 1. Prepoznava nevarnosti na cesti (Simon Plazar)
 <details open>
 <summary>
-
 <h3><a href="https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev">Prepoznava pešcev</a></h3
-<hr>
-
 ></summary>
 
 #### [1. Povzetek projektnih specifikacij](https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev#1-povzetek-projektnih-specifikacij)
