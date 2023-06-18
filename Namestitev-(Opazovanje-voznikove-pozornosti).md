@@ -1,1 +1,1 @@
-# Navodila za prijavo
+# Navodila za namestitev in prijavo v sistem
