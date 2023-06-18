@@ -33,6 +33,31 @@
 
 </details>
 
+<details><summary>
+
+### [Uporaba](https://github.com/SimonPlazar/Projekt-repo/wiki/Uporaba-(Prepoznava-Pe%C5%A1cev))
+
+</summary>
+
+* [Ključni primeri uporabe](https://github.com/SimonPlazar/Projekt-repo/wiki/Uporaba-(Prepoznava-Pe%C5%A1cev)#klju%C4%8Dni-primeri-uporabe)
+  + [Primer uporabe 1: Uporaba predvajalnika](https://github.com/SimonPlazar/Projekt-repo/wiki/Uporaba-(Prepoznava-Pe%C5%A1cev)#primer-uporabe-1-uporaba-predvajalnika)
+  + [Primer uporabe 2: Detektiranje datotek v direktoriju](https://github.com/SimonPlazar/Projekt-repo/wiki/Uporaba-(Prepoznava-Pe%C5%A1cev)#primer-uporabe-2-detektiranje-datotek-v-direktoriju)
+  + [Primer uporabe 3: Detektiranje slike v direktoriju](https://github.com/SimonPlazar/Projekt-repo/wiki/Uporaba-(Prepoznava-Pe%C5%A1cev)#primer-uporabe-3-detektiranje-slike-v-direktoriju)
+
+</details>
+
+<details><summary>
+
+### [Izvedljive Lastnosti](https://github.com/SimonPlazar/Projekt-repo/wiki/Izvedljive-Lastnosti-(Prepoznava-pe%C5%A1ca))
+
+</summary>
+
+* [Dokumentacija izvedenih lastnosti (Feature Documentation)](https://github.com/SimonPlazar/Projekt-repo/wiki/Izvedljive-Lastnosti-(Prepoznava-pe%C5%A1ca)#dokumentacija-izvedenih-lastnosti-feature-documentation)
+  + [Predprocesiranje slike](https://github.com/SimonPlazar/Projekt-repo/wiki/Izvedljive-Lastnosti-(Prepoznava-pe%C5%A1ca)#predprocesiranje-slike)
+  + [Postprocesiranje posnetka](https://github.com/SimonPlazar/Projekt-repo/wiki/Izvedljive-Lastnosti-(Prepoznava-pe%C5%A1ca)#postprocesiranje-posnetka)
+  + [Detekcija na podatkovnem toku (Real-time detekcija)](https://github.com/SimonPlazar/Projekt-repo/wiki/Izvedljive-Lastnosti-(Prepoznava-pe%C5%A1ca)#detekcija-na-podatkovnem-toku-real-time-detekcija)
+
+</details>
 
 ## 2. Opazovanje voznikove pozornosti (Enej Šercer)
 
