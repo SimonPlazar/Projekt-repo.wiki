@@ -1,1 +1,1 @@
-# Navodila za prijavo in
+# Navodila za prijavo
