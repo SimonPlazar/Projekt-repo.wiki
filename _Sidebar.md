@@ -65,6 +65,7 @@
 ### [Namestitev](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Opazovanje voznikove pozornosti))
 
 </summary>
+</details>
 
 
 
