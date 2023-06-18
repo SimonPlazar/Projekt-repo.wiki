@@ -2,7 +2,7 @@
 * ### [Uvod](https://github.com/SimonPlazar/Projekt-repo/wiki/Projekt)
 
 ## 1. Prepoznava nevarnosti na cesti (Simon Plazar)
-<details style="display:none;">
+<details>
 <summary>
 
 ### [Prepoznava pešcev](https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev)
