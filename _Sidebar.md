@@ -22,14 +22,14 @@
 
 </summary>
 
-[Navodila za namestitev in prijavo v sistem](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#navodila-za-namestitev-in-prijavo-v-sistem)
-+ [1. Kloniranje repozitorija](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#1-kloniranje-repozitorija)
-+ [2. Namestitev Pythona](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#2-namestitev-pythona)
-+ [3. Preverjanje namestitve orodja Pip](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#3-preverjanje-namestitve-orodja-pip)
-+ [4. Namestitev Conda okolja](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#4-namestitev-conda-okolja)
-+ [5. Ustvarjanje virtualnega okolja](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#5-ustvarjanje-virtualnega-okolja)
-+ [6. Namestitev zahtev iz datoteke requirements.txt](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#6-namestitev-zahtev-iz-datoteke-requirementstxt)
-+ [7. Testiranje namestitve WIP](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#7-testiranje-namestitve-wip)
+* [Navodila za namestitev in prijavo v sistem](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#navodila-za-namestitev-in-prijavo-v-sistem)
+  + [1. Kloniranje repozitorija](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#1-kloniranje-repozitorija)
+  + [2. Namestitev Pythona](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#2-namestitev-pythona)
+  + [3. Preverjanje namestitve orodja Pip](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#3-preverjanje-namestitve-orodja-pip)
+  + [4. Namestitev Conda okolja](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#4-namestitev-conda-okolja)
+  + [5. Ustvarjanje virtualnega okolja](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#5-ustvarjanje-virtualnega-okolja)
+  + [6. Namestitev zahtev iz datoteke requirements.txt](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#6-namestitev-zahtev-iz-datoteke-requirementstxt)
+  + [7. Testiranje namestitve WIP](https://github.com/SimonPlazar/Projekt-repo/wiki/Namestitev-(Prepoznava-pe%C5%A1cev)#7-testiranje-namestitve-wip)
 
 </details>
 
