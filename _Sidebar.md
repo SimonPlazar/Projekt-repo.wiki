@@ -2,10 +2,12 @@
 * ### [Uvod](https://github.com/SimonPlazar/Projekt-repo/wiki/Projekt)
 
 ## 1. Prepoznava nevarnosti na cesti (Simon Plazar)
-* <details open><summary><h3><a href="https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev">Prepoznava pešcev</a></h3></summary>
+<details open>
+<summary>
 
-<a href="https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev"><h4>Prepoznava pešcev</h4></a>
-<a href="https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev"><h4>Prepoznava pešcev</h4></a>
+* <h3><a href="https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev">Prepoznava pešcev</a></h3
+
+></summary>
 
 #### [1. Povzetek projektnih specifikacij](https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev#1-povzetek-projektnih-specifikacij)
 #### [2. Opis rešitve](https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev#2-opis-re%C5%A1itve)
