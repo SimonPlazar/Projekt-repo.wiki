@@ -5,7 +5,7 @@
 <details open>
 <summary>
 
-* <h3><a href="https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev">Prepoznava pešcev</a></h3
+<h3><a href="https://github.com/SimonPlazar/Projekt-repo/wiki/Prepoznava-pe%C5%A1cev">Prepoznava pešcev</a></h3
 
 ></summary>
 
