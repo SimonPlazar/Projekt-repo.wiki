@@ -74,5 +74,12 @@
 </summary>
 </details>
 
+<details><summary>
+
+### [Projektne Specifikacije](https://github.com/SimonPlazar/Projekt-repo/wiki/Projektne-Specifikacije)
+
+</summary>
+</details>
+
 
 
