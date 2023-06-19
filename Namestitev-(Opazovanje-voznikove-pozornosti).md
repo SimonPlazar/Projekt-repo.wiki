@@ -1,3 +1,3 @@
 # Navodila za namestitev in prijavo v sistem
 
-test
+## Ponovimo vse korake iz Namestitev (Opazovanje Peščev)
