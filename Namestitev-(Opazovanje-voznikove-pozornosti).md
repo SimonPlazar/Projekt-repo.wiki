@@ -29,6 +29,9 @@
 5. Na grafičnemu vmesniku izberemo video, ki se bo predvajal ali pa izpustimo ta del za opcijo, da program zajema video v živo
 6. Kliknemo gumb Start in se začne video.
 
-## 4. Zaženemo strežnik za logiko, s klikom na gumb Logika server
-## 5. Zaženemo program za zaznavanje 
+## 4. Zaženemo strežnik za sprejemanje odločitev, s klikom na gumb Logika server
+## 5. Zaženemo program za zaznavanje karakteristik
+   ```bash
+   python con_pro_detect.py
+   ```
 
