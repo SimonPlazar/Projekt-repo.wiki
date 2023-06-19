@@ -10,7 +10,7 @@ Glavne komponente našega sistema vključujejo:
 
 1. Zajem slike iz kamere v kabini avtomobila.
 2. Klasificiranje voznikovih očeh kot odpre ali zaprte, klasificiranje obraza kot ne utrujenega ali utrujenga.
-3. Sprejemanje odločitev na podlagi prepoznanih klasifikacijah.
+3. Sprejemanje odločitev na podlagi prepoznanih klasifikacij.
 
 # 3. Funkcionalne zahteve
 
