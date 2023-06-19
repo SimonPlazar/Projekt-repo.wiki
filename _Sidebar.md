@@ -83,7 +83,7 @@
 
 <details><summary>
 
-### [Izvedljive Lastnosti](https://github.com/SimonPlazar/Projekt-repo/wiki/Izvedljive-Lastnosti(Opazovanje-voznikove-pozornosti))
+### [Izvedljive Lastnosti](https://github.com/SimonPlazar/Projekt-repo/wiki/Izvedljive-Lastnosti-(Opazovanje-voznikove-pozornosti))
 
 </summary>
 </details>
